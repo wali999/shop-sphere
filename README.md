@@ -39,8 +39,8 @@ The platform provides a seamless shopping experience with curated product listin
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://
-cd 
+git clone https://github.com/wali999/shop-sphere.git
+
 ```
 
 ### 2️⃣ Install Client Dependencies
