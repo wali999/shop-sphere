@@ -1,6 +1,6 @@
 
 # 🛒 ShopSphere
-## Live Link:
+## Live Link: https://shopsphere-zeta.vercel.app/
 
 
 ## 📌 Project Description
