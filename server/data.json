@@ -1,0 +1,86 @@
+[
+    {
+        "id": "1",
+        "name": "Wireless Headphones",
+        "description": "High-quality wireless headphones with noise cancellation and long battery life.",
+        "price": 120,
+        "image": "https://images.unsplash.com/photo-1612858249937-1cc0852093dd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": "2",
+        "name": "Smart Watch",
+        "description": "Smart watch with heart rate monitoring, GPS, and fitness tracking features.",
+        "price": 150,
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+    },
+    {
+        "id": "3",
+        "name": "Bluetooth Speaker",
+        "description": "Portable Bluetooth speaker with deep bass and waterproof design.",
+        "price": 80,
+        "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": "4",
+        "name": "Gaming Mouse",
+        "description": "Ergonomic gaming mouse with RGB lighting and adjustable DPI settings.",
+        "price": 45,
+        "image": "https://images.unsplash.com/photo-1563297007-0686b7003af7?q=80&w=1217&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": "5",
+        "name": "Mechanical Keyboard",
+        "description": "Mechanical keyboard with tactile switches, backlit keys, and durable build.",
+        "price": 95,
+        "image": "https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae"
+    },
+    {
+        "id": "6",
+        "name": "Laptop Stand",
+        "description": "Adjustable aluminum laptop stand for better ergonomics and cooling.",
+        "price": 35,
+        "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+    },
+    {
+        "id": "7",
+        "name": "USB-C Hub",
+        "description": "Multiport USB-C hub with HDMI, USB-A, and SD card support.",
+        "price": 55,
+        "image": "https://images.unsplash.com/photo-1580910051074-0b1c0d09f0b2"
+    },
+    {
+        "id": "8",
+        "name": "Portable SSD",
+        "description": "High-speed portable SSD with 1TB storage capacity for fast file transfer.",
+        "price": 180,
+        "image": "https://images.unsplash.com/photo-1577538926210-fc6cc624fde2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": "9",
+        "name": "Webcam",
+        "description": "1080p HD webcam with built-in microphone, ideal for video conferencing.",
+        "price": 60,
+        "image": "https://images.unsplash.com/photo-1614588876378-b2ffa4520c22?q=80&w=1160&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": "10",
+        "name": "Noise-Canceling Earbuds",
+        "description": "Compact wireless earbuds with active noise cancellation and long battery life.",
+        "price": 130,
+        "image": "https://images.unsplash.com/photo-1580894894515-53d2f94d4d23"
+    },
+    {
+        "id": "11",
+        "name": "Smartphone Gimbal",
+        "description": "3-axis smartphone gimbal stabilizer for smooth video recording.",
+        "price": 90,
+        "image": "https://images.unsplash.com/photo-1643917368642-284c66189b5c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+        "id": "12",
+        "name": "Wireless Charger",
+        "description": "Fast wireless charging pad compatible with Qi-enabled devices.",
+        "price": 40,
+        "image": "https://images.unsplash.com/photo-1633381638729-27f730955c23?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+]
